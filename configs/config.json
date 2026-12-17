@@ -1,0 +1,7 @@
+{
+  "seed": 42,
+  "split": {"train": 0.70, "val": 0.10, "test": 0.20},
+  "k_values": [5, 10, 15, 20],
+  "shap_sample_size": 1000,
+  "latency_sample_size": 1000
+}
