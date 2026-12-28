@@ -1,0 +1,60 @@
+{
+  "5": [
+    "Destination Port",
+    "Init_Win_bytes_backward",
+    "Flow IAT Min",
+    "Init_Win_bytes_forward",
+    "Fwd IAT Min"
+  ],
+  "10": [
+    "Destination Port",
+    "Init_Win_bytes_backward",
+    "Flow IAT Min",
+    "Init_Win_bytes_forward",
+    "Fwd IAT Min",
+    "Bwd Packets/s",
+    "Fwd Packet Length Max",
+    "Bwd IAT Min",
+    "Total Length of Fwd Packets",
+    "Flow Bytes/s"
+  ],
+  "15": [
+    "Destination Port",
+    "Init_Win_bytes_backward",
+    "Flow IAT Min",
+    "Init_Win_bytes_forward",
+    "Fwd IAT Min",
+    "Bwd Packets/s",
+    "Fwd Packet Length Max",
+    "Bwd IAT Min",
+    "Total Length of Fwd Packets",
+    "Flow Bytes/s",
+    "Bwd Packet Length Std",
+    "Packet Length Mean",
+    "Flow Duration",
+    "Max Packet Length",
+    "Fwd IAT Std"
+  ],
+  "20": [
+    "Destination Port",
+    "Init_Win_bytes_backward",
+    "Flow IAT Min",
+    "Init_Win_bytes_forward",
+    "Fwd IAT Min",
+    "Bwd Packets/s",
+    "Fwd Packet Length Max",
+    "Bwd IAT Min",
+    "Total Length of Fwd Packets",
+    "Flow Bytes/s",
+    "Bwd Packet Length Std",
+    "Packet Length Mean",
+    "Flow Duration",
+    "Max Packet Length",
+    "Fwd IAT Std",
+    "Total Backward Packets",
+    "Flow IAT Mean",
+    "Fwd Packet Length Mean",
+    "Fwd IAT Total",
+    "Bwd Packet Length Mean"
+  ]
+}

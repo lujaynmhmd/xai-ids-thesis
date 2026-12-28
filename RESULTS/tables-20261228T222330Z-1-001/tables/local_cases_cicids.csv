@@ -1,0 +1,11 @@
+kind,row,true,pred
+correct,460755,DDoS,DDoS
+correct,435878,PortScan,PortScan
+correct,12425,DoS Hulk,DoS Hulk
+correct,438501,Bot,Bot
+correct,319340,Web Attack - Brute Force,Web Attack - Brute Force
+wrong,347359,BENIGN,PortScan
+wrong,378601,Web Attack - XSS,Web Attack - Brute Force
+wrong,153886,BENIGN,DoS GoldenEye
+wrong,150879,DoS GoldenEye,BENIGN
+wrong,376007,BENIGN,PortScan
